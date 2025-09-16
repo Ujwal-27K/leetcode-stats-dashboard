@@ -1,0 +1,36 @@
+leetcode-stats-dashboard/
+├── src/
+│   ├── client/                 # React Frontend
+│   │   ├── components/
+│   │   │   ├── StatsTable.js
+│   │   │   ├── LoadingSpinner.js
+│   │   │   ├── ErrorAlert.js
+│   │   │   └── UsernameForm.js
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── utils/
+│   │   │   └── csvExport.js
+│   │   ├── styles/             # CSS Styling Files
+│   │   │   ├── App.css
+│   │   │   ├── components.css
+│   │   │   └── global.css
+│   │   └── App.js
+│   ├── server/                 # Node.js Backend
+│   │   ├── controllers/
+│   │   │   └── leetcodeController.js
+│   │   ├── services/
+│   │   │   └── leetcodeService.js
+│   │   ├── middleware/
+│   │   │   └── rateLimiter.js
+│   │   └── server.js
+│   └── shared/                 # Shared Utilities
+│       └── constants.js
+├── public/
+│   ├── index.html
+│   ├── favicon.ico
+│   └── manifest.json
+├── package.json
+├── README.md
+├── .gitignore
+├── .env.example
+└── vercel.json

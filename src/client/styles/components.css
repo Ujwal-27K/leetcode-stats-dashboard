@@ -1,0 +1,328 @@
+/* Component-specific styles */
+
+/* Username Form Component */
+.username-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.username-form .form-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.username-form .form-field {
+  flex: 1;
+}
+
+.username-form .submit-button {
+  height: 56px;
+  min-width: 120px;
+}
+
+@media (max-width: 600px) {
+  .username-form .form-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .username-form .submit-button {
+    width: 100%;
+  }
+}
+
+/* Stats Table Component */
+.stats-table {
+  width: 100%;
+}
+
+.stats-table-toolbar {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stats-table-title {
+  color: #333;
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.stats-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stats-table-filters {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.stats-table-search {
+  min-width: 200px;
+  flex: 1;
+}
+
+.stats-table-difficulty-filter {
+  min-width: 120px;
+}
+
+.stats-table-container {
+  overflow-x: auto;
+}
+
+.stats-table table {
+  min-width: 650px;
+}
+
+.stats-table .MuiTableCell-head {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.stats-table .MuiTableRow-root:hover {
+  background-color: #f8f9fa;
+}
+
+.stats-table .difficulty-chip {
+  min-width: 60px;
+}
+
+.stats-table .problem-link {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.stats-table .problem-link:hover {
+  color: #1565c0;
+  text-decoration: underline;
+}
+
+.stats-table .status-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stats-table .status-icon {
+  font-size: 18px;
+}
+
+.stats-table .MuiTablePagination-root {
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Empty state */
+.stats-table-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.stats-table-empty .empty-icon {
+  font-size: 4rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .stats-table-toolbar {
+    padding: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .stats-table-filters {
+    padding: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .stats-table-search {
+    min-width: auto;
+  }
+  
+  .stats-table table {
+    min-width: 800px;
+  }
+}
+
+/* Loading Spinner Component */
+.loading-spinner {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.loading-spinner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.loading-spinner .MuiCircularProgress-root {
+  margin-bottom: 0.5rem;
+}
+
+.loading-spinner-text {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.loading-spinner-subtext {
+  color: #999;
+  font-size: 0.875rem;
+  max-width: 400px;
+}
+
+/* Error Alert Component */
+.error-alert {
+  margin: 1rem 0;
+}
+
+.error-alert .MuiAlert-root {
+  border-radius: 8px;
+}
+
+.error-alert .MuiAlert-message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.error-alert-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.error-alert-description {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.error-alert-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Difficulty-specific styles */
+.difficulty-easy {
+  color: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+  background-color: rgba(46, 125, 50, 0.1) !important;
+}
+
+.difficulty-medium {
+  color: #f57c00 !important;
+  border-color: #f57c00 !important;
+  background-color: rgba(245, 124, 0, 0.1) !important;
+}
+
+.difficulty-hard {
+  color: #d32f2f !important;
+  border-color: #d32f2f !important;
+  background-color: rgba(211, 47, 47, 0.1) !important;
+}
+
+/* Status-specific styles */
+.status-solved {
+  color: #2e7d32;
+}
+
+.status-attempted {
+  color: #f57c00;
+}
+
+.status-not-attempted {
+  color: #666;
+}
+
+/* CSV Export Button */
+.csv-export-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.csv-export-button:hover {
+  background-color: #45a049;
+}
+
+.csv-export-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive table improvements */
+@media (max-width: 600px) {
+  .stats-table table {
+    font-size: 0.875rem;
+  }
+  
+  .stats-table .MuiTableCell-root {
+    padding: 8px 4px;
+  }
+  
+  .stats-table .difficulty-chip {
+    min-width: 50px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Accessibility improvements */
+.stats-table .MuiTableSortLabel-root:focus,
+.stats-table .MuiTableSortLabel-root:hover {
+  color: #1976d2;
+}
+
+.stats-table .MuiTableSortLabel-active {
+  color: #1976d2 !important;
+}
+
+.stats-table .MuiTableSortLabel-icon {
+  color: #1976d2 !important;
+}
+
+/* Print styles */
+@media print {
+  .stats-table-toolbar,
+  .stats-table-filters,
+  .MuiTablePagination-root {
+    display: none !important;
+  }
+  
+  .stats-table table {
+    min-width: auto !important;
+  }
+  
+  .stats-table .MuiTableRow-root:hover {
+    background-color: transparent !important;
+  }
+}
